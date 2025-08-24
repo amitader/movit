@@ -1,0 +1,377 @@
+{
+    "page": 1,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/jBnnkkXRZ0pV3Tw31Z2ALO638wA.jpg",
+            "genre_ids": [
+                35,
+                10749,
+                18
+            ],
+            "id": 1187075,
+            "original_language": "te",
+            "original_title": "MAD",
+            "overview": "Set in an engineering college and revolves around the antics of the students there, primarily the boys, who get a kick out of torturing the hostel warden.",
+            "popularity": 2.2631,
+            "poster_path": "/nDpOmgBfQZwOpFBcgokQGqd74r1.jpg",
+            "release_date": "2023-10-06",
+            "title": "MAD",
+            "video": false,
+            "vote_average": 6.458,
+            "vote_count": 24
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tXzzKQ1rPKvb2kD4ZkZzDU16eKs.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 881486,
+            "original_language": "te",
+            "original_title": "MAD",
+            "overview": "Have you ever felt lonely in a Relationship..., Marriage or Live_In , doesn't matter, when you can't share your feelings with your companion, it is like travelling to an unknown destination with a troublesome partner.",
+            "popularity": 0.3689,
+            "poster_path": "/oPcrjnofEwm61mSXCVH2LAXai2N.jpg",
+            "release_date": "2021-04-23",
+            "title": "MAD",
+            "video": false,
+            "vote_average": 5.6,
+            "vote_count": 17
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 380683,
+            "original_language": "en",
+            "original_title": "Mad",
+            "overview": "A matriarch past the point of a nervous breakdown, her two daughters that don't give a damn, and the heat-seeking missiles of resentment they toss at each other.",
+            "popularity": 0.3084,
+            "poster_path": "/3k39cchWgKDHEWY5xZq8wwyQsb9.jpg",
+            "release_date": "2016-01-22",
+            "title": "Mad",
+            "video": false,
+            "vote_average": 6.7,
+            "vote_count": 20
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yncLr7wp2dH6TIh2pXbNmp9UKpc.jpg",
+            "genre_ids": [
+                18,
+                28,
+                14
+            ],
+            "id": 1475665,
+            "original_language": "en",
+            "original_title": "MAD",
+            "overview": "After running around the city all day, Mandy finally realizes something a little too late.",
+            "popularity": 0.2095,
+            "poster_path": "/sR6VXLy4ZXKT9X6tpiQmvOpqc2r.jpg",
+            "release_date": "2025-05-22",
+            "title": "MAD",
+            "video": false,
+            "vote_average": 0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 541668,
+            "original_language": "fr",
+            "original_title": "Mad",
+            "overview": "",
+            "popularity": 0.2018,
+            "poster_path": "/ezUD9aVxBR8vEIp2Qi41Jz4hUNd.jpg",
+            "release_date": "2017-06-29",
+            "title": "Mad",
+            "video": false,
+            "vote_average": 7,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1177673,
+            "original_language": "en",
+            "original_title": "MAD",
+            "overview": "Koba and Revaz are working for MAD Russia (Ministry of Apology Delivery in Russia). They must get an honest confession from a Stand-Up comic Slava who accidentally told an unacceptable joke.",
+            "popularity": 0.0143,
+            "poster_path": "/rnF6fC1tRWXw4UKnoVlj6Dq79BW.jpg",
+            "release_date": "",
+            "title": "MAD",
+            "video": false,
+            "vote_average": 6.9,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1367765,
+            "original_language": "en",
+            "original_title": "MAD",
+            "overview": "This short film is my first term project for my Level 3 College Media Course.  Our brief was to make a short horror film revolving around a given decade (my group's was 1960s) and make it look as if it was filmed at that time.",
+            "popularity": 0,
+            "poster_path": "/saw6v2eZvzL6czES7MeF9n8YKjg.jpg",
+            "release_date": "2019-10-22",
+            "title": "MAD",
+            "video": false,
+            "vote_average": 0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rNtd4ZTxcRyUhmpOrKf6rnvmfWy.jpg",
+            "genre_ids": [
+                18,
+                53
+            ],
+            "id": 1254076,
+            "original_language": "en",
+            "original_title": "M.A.D.",
+            "overview": "A couple bunk in their house after the nation endures a chemical attack.",
+            "popularity": 0.0256,
+            "poster_path": "/9ZSp5sNNtehAvhgHEBigTEG6ZQr.jpg",
+            "release_date": "2024-02-14",
+            "title": "M.A.D.",
+            "video": false,
+            "vote_average": 5.6,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10752,
+                35
+            ],
+            "id": 1376084,
+            "original_language": "en",
+            "original_title": "M.A.D.",
+            "overview": "When a young man is forced to remain hunkered down in a nuclear fallout shelter, he does anything and everything to pass the time.",
+            "popularity": 0.0071,
+            "poster_path": null,
+            "release_date": "",
+            "title": "M.A.D.",
+            "video": false,
+            "vote_average": 10,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vDM9m54ag0umBOVF86PN1hReiZc.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1418579,
+            "original_language": "zh",
+            "original_title": "东北美发天团",
+            "overview": "Liu Gengsheng, a down-and-out township hair salon owner, is forced to redeem himself after falling into debt after the death of his wife, Wang Yanhua. He stumbles into a bizarre vocational college, receives alternative training, and experiences absurd and touching growth stories with students of different personalities (old, weak, sick and disabled women). In a series of funny conflicts and tender moments, Liu Gengsheng gradually regains the courage and professional dignity of life, and finally stands on the stage of his dreams. This is a comedy full of humor, satire and inspirational characters.",
+            "popularity": 0.9011,
+            "poster_path": "/iC3hS2cnYPmpiT9nYKYMFLcZmHW.jpg",
+            "release_date": "2025-01-27",
+            "title": "Mad Hairdressers",
+            "video": false,
+            "vote_average": 0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7czwE0kfk5nrPs1UwLXuCBSK5Tf.jpg",
+            "genre_ids": [
+                10751
+            ],
+            "id": 27598,
+            "original_language": "sv",
+            "original_title": "Du är inte klok, Madicken",
+            "overview": "Madicken is a Swedish girl from the upper level family, growing up during the time of first world war which did not include Sweden. She lives happily with her family, experiencing the world and making brave and crazy things.",
+            "popularity": 1.0547,
+            "poster_path": "/dkI20XzqUNLUk6Qa0sTKZcTauaz.jpg",
+            "release_date": "1979-12-13",
+            "title": "You're Out of Your Mind, Madicken",
+            "video": false,
+            "vote_average": 6.1,
+            "vote_count": 31
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8M0AmkFWK4lnbNeqa3poxohDk7l.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 49452,
+            "original_language": "fr",
+            "original_title": "La souriante Madame Beudet",
+            "overview": "An unhappily married woman devises a scheme to get rid of her husband.",
+            "popularity": 0.4126,
+            "poster_path": "/xUdd29vYVJKjDUrjdYfpxytQIdf.jpg",
+            "release_date": "1923-11-09",
+            "title": "The Smiling Madame Beudet",
+            "video": false,
+            "vote_average": 5.895,
+            "vote_count": 81
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yFA4M0HrxXMeVgpxVSN5AE93gq3.jpg",
+            "genre_ids": [
+                35,
+                10751
+            ],
+            "id": 17971,
+            "original_language": "en",
+            "original_title": "Midnight Madness",
+            "overview": "A genius grad student organizes an all-night treasure hunt in which five rival teams composed of colorful oddballs furiously match wits with one another while trying to locate and decipher various cryptic clues planted ingeniously around Los Angeles.",
+            "popularity": 1.9214,
+            "poster_path": "/n4WP23kmCYQ2VjcLgtgPRrQ7fxX.jpg",
+            "release_date": "1980-02-08",
+            "title": "Midnight Madness",
+            "video": false,
+            "vote_average": 5.7,
+            "vote_count": 61
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16,
+                35,
+                10402
+            ],
+            "id": 701569,
+            "original_language": "en",
+            "original_title": "クレしんパラダイス！　メイド・イン・埼玉",
+            "overview": "This collection of short stories was released along with \"Crayon Shin-chan: Explosion! The Hot Spring's Feel Good Final Battle.\"",
+            "popularity": 0.8194,
+            "poster_path": "/GKojSovYCmNLwhThEFwjyMj7uZ.jpg",
+            "release_date": "1999-04-17",
+            "title": "Kureshin Paradise! Made in Saitama",
+            "video": false,
+            "vote_average": 9,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tcl80jrZeBAeqD32oNmypA8OdO4.jpg",
+            "genre_ids": [
+                28
+            ],
+            "id": 172700,
+            "original_language": "cn",
+            "original_title": "金牌師姐",
+            "overview": "Fung and Pan, two policewomen, are assigned to protect a gangster's mistress turned police informant. Her lover orders her assassination, but the attempt fails. In a desperate bid to prevent her going to court, he threatens to kill Pan's stepfather. Pan has no choice but to leave the police force in order to protect her family and seek her revenge.",
+            "popularity": 1.5734,
+            "poster_path": "/y52edCSCoFaGUoEX4IPxGlSbHCI.jpg",
+            "release_date": "1989-11-23",
+            "title": "Princess Madam",
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 16
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1150126,
+            "original_language": "en",
+            "original_title": "Mad Max Exposed",
+            "overview": "Step into the world of the original Mad Max movie and take a rare behind the scenes look at the making of this groundbreaking film.",
+            "popularity": 0.4139,
+            "poster_path": "/peRJajgLPgGWAGnAjMgoZzFod9.jpg",
+            "release_date": "2022-06-01",
+            "title": "Mad Max Exposed",
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/haw8YfztRxpSrAv2LCCdWKlP56K.jpg",
+            "genre_ids": [
+                10402
+            ],
+            "id": 40495,
+            "original_language": "en",
+            "original_title": "Madonna: Blond Ambition World Tour 1990: Live From Nice",
+            "overview": "Blond Ambition World Tour Live contains the final tour date recorded in Nice, France. The release had previously been shown and produced by American network HBO as a television special. In 1992, the LaserDisc release won the Best Music Video-Long Form category at the 34th Grammy Awards. The tour reached North America, Europe and Asia. It was a highly controversial tour, mainly for its juxtaposition of Catholic iconography and sexuality. Rolling Stone called it an \"elaborately choreographed, sexually provocative extravaganza\" and proclaimed it \"the best tour of 1990.\"",
+            "popularity": 0.3625,
+            "poster_path": "/xlJOG0KqEw7hgRcWa7koK35dkRT.jpg",
+            "release_date": "1990-12-13",
+            "title": "Madonna: Blond Ambition World Tour Live",
+            "video": false,
+            "vote_average": 8.3,
+            "vote_count": 22
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/i12ii6PDfNld9sjIb4hdUlpxJa3.jpg",
+            "genre_ids": [
+                35,
+                10751
+            ],
+            "id": 8445,
+            "original_language": "sv",
+            "original_title": "Madicken på Junibacken",
+            "overview": "A second movie based on Astrid Lindgren's novel \"Madicken och Junibackens pims\", which is about two sisters and their adventures in 1910s Sweden.",
+            "popularity": 1.2069,
+            "poster_path": "/klRD7VUMwER6Ba9ZYBFDYP7jNv7.jpg",
+            "release_date": "1980-10-18",
+            "title": "Madicken of June Hill",
+            "video": false,
+            "vote_average": 5.672,
+            "vote_count": 29
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bi2wo3a2ncjbnaGARBCZh3Vfn8v.jpg",
+            "genre_ids": [
+                27,
+                18
+            ],
+            "id": 94525,
+            "original_language": "ja",
+            "original_title": "狂った一頁",
+            "overview": "A man takes a job at an asylum with hopes of freeing his imprisoned wife.",
+            "popularity": 0.6927,
+            "poster_path": "/48lRmIBSvECIZGxKqvkWJxLaHdY.jpg",
+            "release_date": "1926-09-24",
+            "title": "A Page of Madness",
+            "video": false,
+            "vote_average": 7.4,
+            "vote_count": 154
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/glkGofscJgWsJtuIZYcvMjHcSoa.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 259702,
+            "original_language": "es",
+            "original_title": "Pareja enloquecida busca madre de alquiler",
+            "overview": "In this Spanish comedy, a couple’s attempt to find a surrogate mother leads to a whirlwind of humorous situations and misunderstandings. Directed by Mariano Ozores, the film explores the unpredictable twists of family life and the lengths people go to fulfill their dreams.",
+            "popularity": 0.4255,
+            "poster_path": "/wqEnYz4ZG43xMm6DXXoJcnL51de.jpg",
+            "release_date": "1990-04-06",
+            "title": "Maddened Couple Seeks Surrogate Mother",
+            "video": false,
+            "vote_average": 7,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 321,
+    "total_results": 6414
+}

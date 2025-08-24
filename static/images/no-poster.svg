@@ -1,0 +1,11 @@
+<svg width="200" height="300" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder icon showing a missing image">
+  <!-- Sharp-edged background rectangle -->
+  <rect width="100%" height="100%" fill="#2c2c2c"></rect>
+  <!-- Outline frame -->
+  <g fill="none" stroke="#424242" stroke-width="8" stroke-linecap="butt" stroke-linejoin="miter">
+    <rect x="20" y="60" width="160" height="180"></rect>
+    <!-- Simple mountain + sun illustration -->
+    <polyline points="20,180 80,120 110,160 140,130 180,180" fill="none" stroke="#424242" stroke-width="8" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <circle cx="60" cy="110" r="10" fill="none" stroke="#424242" stroke-width="8" stroke-linecap="butt" stroke-linejoin="miter"/>
+  </g>
+</svg>

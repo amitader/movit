@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MOVIT</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <!-- 1. The Header is now permanent, part of the shell -->
+    <header id="header" class="header"></header>
+
+    <!-- 2. The Main content area where pages will be dynamically injected -->
+    <main id="main-content"></main>
+
+    <!-- 3. The Modal and Notification containers are also permanent -->
+    <div id="add-to-list-modal" class="modal-overlay"> ... (your modal HTML) ... </div>
+    <div id="notification-container" class="notification-container"></div>
+
+    <!-- 4. Scripts -->
+    <script src="/static/js/common.js"></script>
+    <script src="/static/js/header.js"></script>
+    <!-- The NEW Router Script -->
+    <script src="/static/js/router.js"></script>
+</body>
+</html>
